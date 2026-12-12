@@ -6,7 +6,7 @@ I turn business questions and fragmented data into clear requirements, useful an
 
 ## Analyst Profile
 
-I am pursuing a Bachelor of Business Studies in Management Information Systems at the University of Dhaka (2022–2026). My work spans business and product analysis, data analytics, and BI—from process mapping and requirements documentation to SQL analysis, dashboards, and experiment design.
+My academic background is in Management Information Systems at the University of Dhaka, where I studied for a Bachelor of Business Studies (2022–2026). My work spans business and product analysis, data analytics, and BI—from process mapping and requirements documentation to SQL analysis, dashboards, and experiment design.
 
 At Cloudly Infotech, I work across product marketing and analytics: market and competitor research, AI-assisted account intelligence, campaign measurement, Looker Studio dashboards, and Python research tools. Previously, at Codveda Technologies, I cleaned multi-source data, performed exploratory analysis, built Power BI and Looker Studio dashboards, and applied SQL, correlation, regression, and A/B testing.
 
