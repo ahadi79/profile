@@ -34,4 +34,4 @@ At Cloudly Infotech, I work across product marketing and analytics: market and c
 
 - [Business Analyst portfolio](https://ahadinur.vercel.app) — primary profile and analysis work
 - [Marketing portfolio](https://ahadinur3.vercel.app) — supporting B2B research, content, and campaign work
-- [GitHub](https://github.com/ahadi79) · [LinkedIn](https://www.linkedin.com/in/ahadi-nur-m8055aan/) · [Email](mailto:ahadi.nur36@gmail.com)
+- [GitHub](https://github.com/ahadi79) · [LinkedIn](https://www.linkedin.com/in/ahadi-nur/) · [Email](mailto:ahadi.nur36@gmail.com)
